@@ -357,6 +357,26 @@ footer a{color:var(--cream)}
 .poster{animation:posterIn .9s cubic-bezier(.2,.8,.2,1) .2s both}
 .stamp{animation:stampIn .5s cubic-bezier(.3,1.6,.5,1) .8s both}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rvon .rv{opacity:1;translate:none}}
+
+/* ---- stage collage ---- */
+.hero{position:relative}
+.hero .wrap:first-child{grid-template-columns:1fr 1fr}
+.stage{position:relative;height:600px}
+.stage .poster{z-index:3;position:absolute;left:24%;top:30%;width:52%}
+.stage .poster .pbill b{font-size:1.5rem}.stage .poster .pbill .date{font-size:.85rem}.stage .poster .pbill span{font-size:.62rem}
+.gig{position:absolute;margin:0;background:var(--cream);padding:8px 8px 30px;box-shadow:0 22px 44px rgba(0,0,0,.65);z-index:2;width:46%}
+.gig img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.gig figcaption{position:absolute;left:10px;right:8px;bottom:6px;font-family:var(--hand);font-size:15px;color:var(--black)}
+.g1{left:0;top:2%;transform:rotate(-7deg);width:48%}
+.g2{right:0;top:0;transform:rotate(6deg);width:44%}
+.g3{left:-2%;bottom:0;transform:rotate(5deg);width:26%}
+.g3 img{aspect-ratio:3/4}
+.g4{right:0;bottom:2%;transform:rotate(-5deg);width:40%}
+.eq{position:absolute;left:0;right:0;bottom:0;height:120px;display:flex;align-items:flex-end;gap:4px;padding:0 4px;opacity:.28;pointer-events:none;z-index:0}
+.eq i{flex:1;background:linear-gradient(var(--orange),var(--orange-d));height:22%;transform-origin:bottom;border-radius:2px 2px 0 0}
+.hero .wrap{position:relative;z-index:1}
+@media (max-width:900px){.hero .wrap:first-child{grid-template-columns:1fr}.stage{height:min(125vw,600px);margin-top:20px}.stage .poster{left:14%;top:26%;width:72%}.stage .poster .pbill b{font-size:1.25rem}.stage .stamp{transform:scale(.7) rotate(-12deg)}.eq{height:70px}}
+@media (max-width:520px){.gig figcaption{font-size:12px}.gig{padding:5px 5px 22px}}
 </style>
 </head>
 <body>
@@ -390,6 +410,11 @@ footer a{color:var(--cream)}
         <a class="btn" href="#visit">Find the shop</a>
       </div>
     </div>
+    <div class="stage">
+    <figure class="gig g1" aria-hidden="true"><img src="img/guitar-wall.jpg" alt=""><figcaption>The guitar wall</figcaption></figure>
+    <figure class="gig g2" aria-hidden="true"><img src="img/drumkit.jpg" alt=""><figcaption>Kits on the floor</figcaption></figure>
+    <figure class="gig g3" aria-hidden="true"><img src="img/ukulele-wall.jpg" alt=""><figcaption>Ukuleles</figcaption></figure>
+    <figure class="gig g4" aria-hidden="true"><img src="img/speaker-wall.jpg" alt=""><figcaption>Amps to try</figcaption></figure>
     <div class="poster" aria-hidden="false">
       <span class="tape t1"></span><span class="tape t2"></span>
       <div class="ph">
@@ -403,6 +428,8 @@ footer a{color:var(--cream)}
       <div class="stamp" aria-label="Rated 4.9 out of 5 on Google"><b>4.9</b><span>on Google</span></div>
     </div>
   </div>
+  </div>
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
     <div class="ticker" aria-label="Quick facts">
       <span><b>30+ years</b> serving musicians</span>
@@ -858,6 +885,41 @@ footer a{color:var(--cream)}
   if(!window.ScrollTrigger) return;
   gsap.registerPlugin(ScrollTrigger);
   gsap.to('.poster .ph img',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+})();
+
+/* ---- hero: photos fly in, poster drops, eq + beat ---- */
+(function(){
+  if(!window.gsap) return;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bars=[].slice.call(document.querySelectorAll('.eq i'));
+  if(reduce){bars.forEach(function(b,k){b.style.height=(20+40*Math.abs(Math.sin(k*.6)))+'%'});return;}
+  var tl=gsap.timeline({delay:.4});
+  tl.from('.stage .poster',{y:-260,rotation:-14,opacity:0,duration:.8,ease:'bounce.out'})
+    .from('.g1',{x:-700,rotation:-50,opacity:0,duration:.8,ease:'back.out(1.5)'},'-=.35')
+    .from('.g2',{x:700,rotation:45,opacity:0,duration:.8,ease:'back.out(1.5)'},'-=.6')
+    .from('.g3',{x:-600,y:200,rotation:40,opacity:0,duration:.8,ease:'back.out(1.5)'},'-=.6')
+    .from('.g4',{x:600,y:220,rotation:-40,opacity:0,duration:.8,ease:'back.out(1.5)'},'-=.6')
+    .from('.stage .stamp',{scale:3.2,rotation:-90,opacity:0,duration:.4,ease:'power4.in'},'-=.2');
+  /* beat: 120bpm */
+  var beat=.5,t0=performance.now();
+  function frame(now){
+    var t=(now-t0)/1000,ph=(t%beat)/beat,kick=Math.pow(1-ph,3);
+    bars.forEach(function(b,k){
+      var v=.18+.35*Math.abs(Math.sin(t*2.1+k*.45))*Math.abs(Math.cos(t*.7+k*.13))+.45*kick*Math.max(0,1-Math.abs(k-24)/30);
+      b.style.transform='scaleY('+(v*4.2)+')';
+    });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  tl.add(function(){
+    gsap.to('.gig',{scale:1.03,duration:.12,repeat:-1,yoyo:true,repeatDelay:.26,ease:'power2.out',stagger:{each:.25}});
+    gsap.to('.hero h1 .up',{scale:1.06,duration:.1,repeat:-1,yoyo:true,repeatDelay:.3,ease:'power2.out',transformOrigin:'left bottom'});
+  });
+  if(window.ScrollTrigger){
+    [['.g1',-90,-12],['.g2',-140,12],['.g3',-40,10],['.g4',-120,-10]].forEach(function(a){
+      gsap.to(a[0],{y:a[1],rotation:a[2],ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    });
+  }
 })();
 </script>
 </body>
