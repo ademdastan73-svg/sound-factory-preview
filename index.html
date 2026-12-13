@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Sound Factory, Athlone | Guitars, Drums, Keys, Amps &amp; PA</title>
+<meta name="description" content="The Sound Factory, Upper Irishtown, Athlone. Athlone's music shop for over 30 years: acoustic and electric guitars, bass, drums, keyboards, digital pianos, trad instruments, amps, effects and PA. Lessons, hire and venue installs. Open 10am–5.30pm, Monday to Saturday.">
+<meta property="og:title" content="The Sound Factory, Athlone — Turn it up">
+<meta property="og:description" content="Guitars, drums, keys, amps and PA in the centre of Athlone. Come in and try the real thing.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/shopfront.jpg">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="icon" href="img/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicStore",
+  "name": "The Sound Factory",
+  "description": "Independent music shop in Athlone serving musicians for over 30 years: acoustic and electric guitars, bass guitars, banjos, mandolins, violins, accordions, ukuleles, drums, keyboards and digital pianos, guitar amplification and effects, PA systems and accessories. Also music lessons, instrument and PA hire, and sound installation for pubs, churches and live music venues.",
+  "url": "https://thesoundfactory.town.ie/",
+  "logo": "https://thesoundfactory.town.ie/wp-content/uploads/2016/03/logo-2.png",
+  "image": "https://thesoundfactory.town.ie/wp-content/uploads/2016/03/sound_factory_front.jpg",
+  "telephone": "+353 90 647 8983",
+  "email": "bennydermody@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Upper Irishtown",
+    "addressLocality": "Athlone",
+    "addressRegion": "Co. Westmeath",
+    "addressCountry": "IE"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "10:00",
+    "closes": "17:30"
+  }],
+  "areaServed": "Athlone and the Midlands",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Instruments, equipment and services",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Music lessons"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instrument and PA equipment hire"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sound installation for pubs, churches and live music venues"}}
+    ]
+  }
+}
+</script>
+
+<style>
+:root{
+  --black:#0e0d0c; --ink:#181512; --wall:#121110;
+  --orange:#F68121; --orange-d:#c9600f; --cream:#F3E9D6; --paper:#EADCC2;
+  --muted:#a89d8c;
+  --display:"Anton","Impact","Arial Narrow",sans-serif;
+  --body:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --hand:"Permanent Marker","Comic Sans MS",cursive;
+  --rip:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M0 20V8l10 4 8-7 9 5 8-6 9 7 8-5 8 7 10-6 8 3 10-7 9 6 8-3 9 6 8-7 9 4 9-5 8 7 9-4 9 5 9-7 9 5 8-4 8 2v12z'/%3E%3C/svg%3E");
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+body{margin:0;background:var(--wall);color:var(--cream);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.grain{position:relative;isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;background:var(--grain);opacity:.5;pointer-events:none;z-index:-1}
+.rip{position:relative}
+.rip::before{content:"";position:absolute;left:0;right:0;top:-19px;height:20px;background:var(--ripc,var(--cream));-webkit-mask:var(--rip) repeat-x 0 0/220px 20px;mask:var(--rip) repeat-x 0 0/220px 20px;z-index:2}
+.kicker{font-family:var(--body);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:.92;margin:0;letter-spacing:.005em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:.6em;font-family:var(--display);text-transform:uppercase;font-size:1.15rem;letter-spacing:.04em;padding:.8em 1.25em;text-decoration:none;border:3px solid currentColor;transition:transform .15s,background .15s,color .15s;cursor:pointer;background:none;color:inherit}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 currentColor}
+.btn.solid{background:var(--orange);color:var(--black);border-color:var(--orange)}
+.btn.solid:hover{box-shadow:4px 4px 0 var(--cream)}
+
+/* ---------- header ---------- */
+.top{position:absolute;top:0;left:0;right:0;z-index:20;padding:18px 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:46px;height:46px;object-fit:contain}
+.brand span{font-family:var(--display);font-size:1.35rem;line-height:.9;text-transform:uppercase;letter-spacing:.02em}
+.brand small{display:block;margin-top:5px;font-family:var(--body);font-weight:700;font-size:.62rem;letter-spacing:.25em;color:var(--orange)}
+.nav{display:flex;gap:22px;align-items:center}
+.nav a{font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none}
+.nav a:hover{color:var(--orange)}
+.nav .call{border:2px solid var(--orange);color:var(--orange);padding:.5em .9em}
+@media (max-width:760px){.nav a:not(.call){display:none}.brand span{font-size:1.1rem}}
+
+/* ---------- hero ---------- */
+.hero{min-height:min(100vh,940px);padding:120px 0 90px;background:
+  radial-gradient(circle at 78% 30%,rgba(246,129,33,.18),transparent 45%),
+  radial-gradient(rgba(243,233,214,.07) 1.2px,transparent 1.6px) 0 0/7px 7px,
+  var(--wall);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(4.6rem,11.5vw,10.5rem);line-height:.84;color:var(--cream)}
+.hero h1 .w{display:inline-block}
+.hero h1 .up{display:block;width:max-content;margin-top:.06em}
+.hero h1 .up{color:var(--orange);position:relative}
+.hero h1 .up::after{display:none;content:"";position:absolute;left:.04em;right:.5em;bottom:.02em;height:.06em;background:var(--cream);transform:rotate(-1.5deg)}
+.hero .presents{color:var(--orange);margin-bottom:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.hero .presents::before{content:"";width:38px;height:3px;background:var(--orange)}
+.hero p.lede{font-size:clamp(1.05rem,1.6vw,1.3rem);max-width:30em;margin:26px 0 30px;color:#e6dcc8}
+.hero p.lede strong{color:var(--cream)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.poster{position:relative;transform:rotate(2.5deg);background:var(--cream);padding:14px 14px 0;box-shadow:0 30px 60px rgba(0,0,0,.6);clip-path:polygon(0 1.5%,6% .6%,13% 2%,21% .4%,30% 1.6%,38% .5%,47% 2.2%,55% .8%,63% 1.9%,72% .3%,80% 1.5%,88% .6%,95% 2%,100% .9%,100% 98.6%,93% 99.6%,85% 98%,77% 99.4%,69% 97.9%,60% 99.7%,51% 98.2%,43% 99.5%,35% 97.8%,26% 99.3%,18% 98%,9% 99.6%,0 98.4%)}
+.poster .ph{position:relative;overflow:hidden;background:var(--orange)}
+.poster .ph img{width:100%;height:auto;aspect-ratio:640/408;object-fit:cover;filter:grayscale(1) contrast(1.25) brightness(1.05);mix-blend-mode:multiply}
+.poster .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(var(--black) 1px,transparent 1.5px) 0 0/5px 5px;opacity:.35;mix-blend-mode:multiply}
+.poster .pbill{color:var(--black);padding:14px 4px 22px;display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:end}
+.poster .pbill b{font-family:var(--display);font-weight:400;font-size:2.2rem;line-height:.9;text-transform:uppercase}
+.poster .pbill span{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.poster .pbill .date{grid-row:span 2;text-align:right;font-family:var(--display);font-size:1.05rem;letter-spacing:.06em;color:var(--orange-d);line-height:1.1}
+.tape{position:absolute;width:110px;height:30px;background:rgba(243,233,214,.55);backdrop-filter:blur(1px);box-shadow:0 1px 3px rgba(0,0,0,.25);z-index:3}
+.tape.t1{top:-8px;left:30px;transform:rotate(-8deg)}
+.tape.t2{top:-6px;right:24px;transform:rotate(7deg)}
+.stamp{position:absolute;right:14px;bottom:96px;width:118px;height:118px;border-radius:50%;background:var(--orange);color:var(--black);display:grid;place-content:center;text-align:center;transform:rotate(-12deg);box-shadow:0 8px 20px rgba(0,0,0,.4);z-index:4}
+.stamp b{font-family:var(--display);font-weight:400;font-size:2.6rem;line-height:.85}
+.stamp span{font-weight:800;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase}
+.ticker{margin-top:56px;border-top:2px dashed rgba(243,233,214,.35);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 34px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--muted)}
+.ticker b{color:var(--cream)}
+@media (max-width:900px){
+  .hero{padding-top:110px}
+  .hero .wrap{grid-template-columns:1fr}
+  .poster{max-width:460px;margin:20px auto 0;transform:rotate(1.8deg)}
+  .stamp{right:12px;width:96px;height:96px}.stamp b{font-size:2.1rem}
+}
+
+/* ---------- play ---------- */
+.play{--ripc:var(--orange);background:var(--orange);color:var(--black);padding:90px 0 100px}
+.play .head{display:grid;grid-template-columns:1fr auto;gap:20px 40px;align-items:end;margin-bottom:34px}
+.play h2{font-size:clamp(3.2rem,8vw,6.8rem)}
+.play .head p{max-width:30em;margin:14px 0 0;font-size:1.08rem;font-weight:500}
+.play .head .hand{font-family:var(--hand);font-size:1.5rem;transform:rotate(-4deg);display:inline-block;max-width:11em;line-height:1.15;text-align:right}
+.amp{background:var(--black);color:var(--cream);border-radius:14px;padding:22px;box-shadow:0 18px 0 #6d340c,0 30px 50px rgba(0,0,0,.35);position:relative}
+.amp::before{content:"";position:absolute;inset:8px;border:2px solid rgba(243,233,214,.08);border-radius:9px;pointer-events:none}
+.panel{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;justify-content:space-between;margin-bottom:20px;position:relative}
+.chords{display:flex;flex-wrap:wrap;gap:8px}
+.chords button{font-family:var(--display);font-size:1.25rem;min-width:56px;padding:.45em .7em;background:#24201c;color:var(--cream);border:2px solid #3a332c;border-radius:6px;cursor:pointer;text-transform:none;transition:background .12s,border-color .12s,transform .1s}
+.chords button:hover{border-color:var(--orange)}
+.chords button[aria-pressed="true"]{background:var(--orange);color:var(--black);border-color:var(--orange)}
+.chords button.free{font-family:var(--body);font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.strum{display:flex;gap:8px}
+.strum button{font-family:var(--display);font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;padding:.55em 1em;border-radius:6px;border:2px solid var(--cream);background:var(--cream);color:var(--black);cursor:pointer}
+.strum button.up{background:none;color:var(--cream)}
+.strum button:active{transform:translateY(2px)}
+.knob{display:flex;align-items:center;gap:12px}
+.knob label{font-weight:800;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.knob output{font-family:var(--display);font-size:1.6rem;color:var(--orange);min-width:2ch;text-align:right}
+.knob input{-webkit-appearance:none;appearance:none;width:150px;height:8px;border-radius:8px;background:linear-gradient(90deg,var(--orange) var(--p,45%),#3a332c var(--p,45%));outline-offset:6px}
+.knob input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#555,#111 70%);border:3px solid var(--cream);cursor:pointer}
+.knob input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#222;border:3px solid var(--cream);cursor:pointer}
+.neck{position:relative;border-radius:8px;overflow:hidden;background:
+  linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.25)),
+  repeating-linear-gradient(90deg,#3b2414 0 3px,#43291a 3px 7px,#382213 7px 9px);
+  box-shadow:inset 0 0 0 2px #000}
+.board{display:grid;grid-template-columns:70px repeat(5,1fr);grid-template-rows:repeat(6,46px);position:relative;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.cell{position:relative;border:0;margin:0;padding:0;background:transparent;cursor:pointer;color:inherit;-webkit-tap-highlight-color:transparent}
+.cell.f0{background:rgba(14,13,12,.55)}
+.cell.f0::after{content:"";position:absolute;top:0;bottom:0;right:0;width:7px;background:linear-gradient(90deg,#f6efe0,#cfc3ab)}
+.cell:not(.f0)::after{content:"";position:absolute;top:0;bottom:0;right:0;width:4px;background:linear-gradient(90deg,#9a9a9a,#eaeaea,#8a8a8a)}
+.cell:hover{background:rgba(246,129,33,.12)}
+.cell.f0:hover{background:rgba(246,129,33,.18)}
+.str{position:absolute;left:0;right:0;top:50%;height:var(--t,2px);transform:translateY(-50%);background:linear-gradient(180deg,#fff7e6,#b9a988);box-shadow:0 1px 1px rgba(0,0,0,.7);pointer-events:none}
+.cell.wound .str{background:repeating-linear-gradient(90deg,#d9c79f 0 2px,#8f7d58 2px 3px)}
+.ring .str{animation:vib .09s linear 8}
+@keyframes vib{0%,100%{transform:translateY(-50%)}25%{transform:translateY(calc(-50% - 1.5px))}75%{transform:translateY(calc(-50% + 1.5px))}}
+.dot{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--orange);color:var(--black);font-family:var(--display);font-size:.95rem;display:grid;place-items:center;transform:scale(0);transition:transform .18s cubic-bezier(.3,1.6,.5,1);pointer-events:none;box-shadow:0 2px 0 #6d340c;z-index:2}
+.cell.on .dot{transform:scale(1)}
+.cell.open .dot{background:transparent;border:3px solid var(--orange);color:var(--orange);box-shadow:none;transform:scale(.85)}
+.cell.mute .dot{background:transparent;color:#d65a4a;font-size:1.5rem;box-shadow:none;transform:scale(1)}
+.cell.hit .dot{transform:scale(1.25);background:var(--cream)}
+.cell.flash::before{content:"";position:absolute;inset:6px;border-radius:50%;background:radial-gradient(rgba(246,129,33,.65),transparent 70%);animation:fl .5s ease-out forwards;pointer-events:none}
+@keyframes fl{from{opacity:1;transform:scale(.6)}to{opacity:0;transform:scale(1.4)}}
+.slab{position:absolute;left:8px;top:50%;transform:translateY(-50%);font-family:var(--display);font-size:.85rem;color:var(--muted);pointer-events:none;z-index:1}
+.inlay{position:absolute;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffaf0,#c9bda6);opacity:.75;pointer-events:none;transform:translate(-50%,-50%)}
+.fretnums{display:grid;grid-template-columns:70px repeat(5,1fr);margin-top:8px;font-family:var(--display);color:var(--muted);font-size:.85rem;text-align:center}
+.readout{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;margin-top:16px;align-items:baseline}
+.readout .now{font-family:var(--display);font-size:1.7rem;text-transform:uppercase;color:var(--cream)}
+.readout .now em{font-style:normal;color:var(--orange)}
+.readout small{color:var(--muted);font-size:.85rem}
+.play .after{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 30px;align-items:center;margin-top:44px}
+.play .after p{margin:0;font-family:var(--display);text-transform:uppercase;font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1}
+.play .after .btn{color:var(--black)}
+noscript p{background:var(--black);color:var(--cream);padding:16px;border-radius:8px}
+@media (max-width:760px){
+  .play{padding:80px 0 80px}
+  .play .head{grid-template-columns:1fr}
+  .play .head .hand{text-align:left}
+  .amp{padding:16px 14px}
+  .panel{gap:14px}
+  .chords button{min-width:0;flex:1 0 calc(25% - 8px)}
+  .strum{width:100%}.strum button{flex:1}
+  .knob{width:100%}.knob input{flex:1}
+  .board{grid-template-columns:repeat(6,1fr);grid-template-rows:52px repeat(5,62px);touch-action:pan-y}
+  .cell.f0::after{top:auto;left:0;right:0;bottom:0;width:auto;height:7px;background:linear-gradient(180deg,#f6efe0,#cfc3ab)}
+  .cell:not(.f0)::after{top:auto;left:0;right:0;bottom:0;width:auto;height:4px;background:linear-gradient(180deg,#9a9a9a,#eaeaea,#8a8a8a)}
+  .str{left:50%;right:auto;top:0;bottom:0;height:auto;width:var(--t,2px);transform:translateX(-50%)}
+  .cell.wound .str{background:repeating-linear-gradient(180deg,#d9c79f 0 2px,#8f7d58 2px 3px)}
+  @keyframes vib{0%,100%{transform:translateX(-50%)}25%{transform:translateX(calc(-50% - 1.5px))}75%{transform:translateX(calc(-50% + 1.5px))}}
+  .slab{left:50%;top:6px;transform:translateX(-50%)}
+  .neck{background:linear-gradient(90deg,rgba(255,255,255,.04),rgba(0,0,0,.25)),repeating-linear-gradient(180deg,#3b2414 0 3px,#43291a 3px 7px,#382213 7px 9px)}
+  .fretnums{display:none}
+}
+
+/* ---------- line-up ---------- */
+.lineup{--ripc:var(--wall);padding:100px 0 110px;background:
+  radial-gradient(rgba(243,233,214,.06) 1.2px,transparent 1.6px) 0 0/7px 7px,var(--wall)}
+.bill{position:relative;max-width:900px;margin:0 auto;background:var(--cream);color:var(--black);padding:56px clamp(20px,5vw,64px) 44px;text-align:center;transform:rotate(-1deg);box-shadow:0 30px 60px rgba(0,0,0,.55);overflow:hidden}
+.bill::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;left:50%;top:-380px;transform:translateX(-50%);background:radial-gradient(var(--orange) 2.1px,transparent 2.6px) 0 0/9px 9px;opacity:.35;pointer-events:none}
+.bill > *{position:relative}
+.bill .kicker{color:var(--orange-d)}
+.bill h2{font-size:clamp(2.6rem,7.4vw,5.6rem);margin:16px 0 6px;line-height:.9}
+.bill .l2{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.7rem,4.3vw,3.1rem);line-height:1;margin:14px 0 0}
+.bill .l3{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.25rem,3vw,2.1rem);line-height:1.05;margin:14px 0 0;color:#3a2f25}
+.bill .l4{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.05rem,2.4vw,1.6rem);line-height:1.1;margin:14px 0 0;color:#5a4a3a}
+.bill .sep{color:var(--orange);padding:0 .2em}
+.bill hr{border:0;border-top:3px solid var(--black);margin:34px auto 26px;width:70%}
+.guests{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left}
+.guest{border:3px solid var(--black);padding:18px 16px 16px;position:relative}
+.guest .kicker{font-size:.64rem;color:var(--orange-d)}
+.guest h3{font-size:1.75rem;margin:6px 0 8px}
+.guest p{margin:0;font-size:.95rem;line-height:1.45}
+.bill .small{margin:28px auto 0;max-width:46em;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#5a4a3a;line-height:1.7}
+.bill .tape.t1{top:-6px;left:40px}.bill .tape.t2{top:-4px;right:36px}
+.pricematch{max-width:900px;margin:56px auto 0;display:grid;grid-template-columns:auto 1fr;align-items:stretch;background:var(--orange);color:var(--black);transform:rotate(.8deg);box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.pricematch .stub{padding:22px 24px;border-right:3px dashed var(--black);font-family:var(--display);font-size:1rem;letter-spacing:.1em;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;text-transform:uppercase}
+.pricematch div.txt{padding:26px clamp(18px,4vw,40px)}
+.pricematch h3{font-size:clamp(1.9rem,4.4vw,3.1rem)}
+.pricematch p{margin:10px 0 0;font-weight:500;max-width:36em}
+@media (max-width:760px){
+  .guests{grid-template-columns:1fr}
+  .bill{transform:none}
+  .pricematch{transform:none}
+}
+
+/* ---------- inside ---------- */
+.inside{--ripc:var(--ink);background:var(--ink);padding:100px 0 110px}
+.sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 30px;margin-bottom:46px}
+.sechead h2{font-size:clamp(3rem,7.5vw,6rem)}
+.sechead h2 em{font-style:normal;color:var(--orange)}
+.sechead p{max-width:28em;margin:0;color:#d9cfbc}
+.wall{display:grid;grid-template-columns:repeat(12,1fr);gap:26px 22px}
+.snap{position:relative;background:var(--cream);padding:10px 10px 0;box-shadow:0 18px 34px rgba(0,0,0,.5);margin:0}
+.snap img{width:100%;height:auto;object-fit:cover}
+.snap figcaption{font-family:var(--hand);color:var(--black);font-size:1.1rem;padding:8px 4px 12px;line-height:1.2}
+.snap .tape{width:84px;height:24px;top:-10px;left:50%;margin-left:-42px}
+.s1{grid-column:1/8;transform:rotate(-1.4deg)}
+.s1 img{aspect-ratio:640/427}
+.s2{grid-column:8/13;transform:rotate(2deg);align-self:center}
+.s2 img{aspect-ratio:640/427}
+.s3{grid-column:1/5;transform:rotate(1.6deg)}
+.s3 img{aspect-ratio:4/5}
+.s4{grid-column:5/10;transform:rotate(-2deg);margin-top:30px}
+.s4 img{aspect-ratio:640/427}
+.s5{grid-column:10/13;transform:rotate(2.4deg)}
+.s5 img{aspect-ratio:320/480}
+.s6{grid-column:2/7;transform:rotate(-1deg)}
+.s6 img{aspect-ratio:640/427}
+.s7{grid-column:7/12;transform:rotate(1.4deg);margin-top:-20px}
+.s7 img{aspect-ratio:640/427}
+.duo img{filter:grayscale(1) contrast(1.15)}
+@media (max-width:760px){
+  .wall{grid-template-columns:repeat(2,1fr);gap:22px 14px}
+  .s1,.s2,.s4,.s6,.s7{grid-column:1/3;margin-top:0}
+  .s3,.s5{grid-column:auto}
+  .s3 img,.s5 img{aspect-ratio:3/4}
+  .snap figcaption{font-size:1rem}
+}
+
+/* ---------- benny ---------- */
+.benny{--ripc:var(--cream);background:var(--cream);color:var(--black);padding:100px 0 110px}
+.benny .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.benny .pic{position:relative}
+.benny .pic img{width:100%;height:auto;aspect-ratio:640/427;object-fit:cover;filter:grayscale(1) contrast(1.2);position:relative;z-index:1}
+.benny .pic::before{content:"";position:absolute;inset:14px -14px -14px 14px;background:var(--orange)}
+.benny .pic .scrawl{position:absolute;left:-10px;bottom:-30px;font-family:var(--hand);font-size:1.6rem;color:var(--black);background:var(--orange);padding:4px 14px;transform:rotate(-5deg);z-index:3}
+.benny h2{font-size:clamp(3.2rem,8vw,6.4rem)}
+.benny h2 em{font-style:normal;color:var(--orange-d)}
+.benny p{font-size:1.08rem;max-width:34em}
+.press{margin:28px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.press li{border-left:6px solid var(--orange);padding:4px 0 4px 16px}
+.press q{font-family:var(--display);font-size:1.45rem;text-transform:uppercase;line-height:1.05;display:block;quotes:"“" "”"}
+.press cite{font-style:normal;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#6b5b48}
+.press cite a{text-decoration-color:var(--orange)}
+@media (max-width:900px){.benny .wrap{grid-template-columns:1fr}.benny .pic{max-width:560px}}
+
+/* ---------- word ---------- */
+.word{--ripc:var(--wall);background:var(--wall);padding:100px 0 110px}
+.word .wrap{position:relative}
+.strips{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:10px;align-items:start}
+.strip{background:var(--paper);color:var(--black);padding:34px 30px 26px;position:relative;margin:0;box-shadow:0 18px 30px rgba(0,0,0,.45);clip-path:polygon(0 3%,8% 0,17% 2.5%,26% .5%,36% 3%,45% .8%,55% 2.6%,64% .2%,73% 2.2%,83% .6%,92% 2.8%,100% 1%,100% 97%,91% 99.6%,82% 97.4%,72% 99.8%,62% 97.2%,53% 99.4%,43% 97.6%,34% 100%,24% 97.5%,15% 99.5%,6% 97.3%,0 99%)}
+.strip:nth-child(1){transform:rotate(-1.5deg)}
+.strip:nth-child(2){transform:rotate(1.2deg);margin-top:40px}
+.strip blockquote{margin:0;font-size:clamp(1.25rem,2.2vw,1.6rem);font-weight:500;line-height:1.35}
+.strip blockquote::before{content:"“";display:block;font-family:var(--display);font-size:5rem;line-height:.6;color:var(--orange);height:.45em}
+.strip figcaption{margin-top:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+.strip figcaption span{display:block;font-weight:500;letter-spacing:.04em;text-transform:none;color:#6b5b48;font-size:.82rem;margin-top:2px}
+.rating{display:flex;align-items:center;gap:22px;margin-top:56px;flex-wrap:wrap}
+.rating .big{font-family:var(--display);font-size:clamp(4.5rem,11vw,8rem);line-height:.8;color:var(--orange)}
+.rating .stars{font-size:1.6rem;letter-spacing:.12em;color:var(--orange)}
+.rating p{margin:4px 0 0;color:#d9cfbc;max-width:26em}
+@media (max-width:760px){.strips{grid-template-columns:1fr}.strip:nth-child(2){margin-top:0}}
+
+/* ---------- visit ---------- */
+.visit{--ripc:var(--orange);background:var(--orange);color:var(--black);padding:100px 0 110px}
+.visit h2{font-size:clamp(3.4rem,9vw,7.2rem)}
+.ticket{margin-top:40px;display:grid;grid-template-columns:1.25fr .75fr;background:var(--black);color:var(--cream);position:relative;border-radius:10px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.ticket::before,.ticket::after{content:"";position:absolute;left:calc(62.5% - 16px);width:32px;height:32px;border-radius:50%;background:var(--orange);z-index:2}
+.ticket::before{top:-16px}.ticket::after{bottom:-16px}
+.tmain{padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:28px 34px}
+.tmain .kicker{color:var(--orange);font-size:.7rem;display:block;margin-bottom:6px}
+.tmain .val{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.02}
+.tmain .val a{text-decoration:none;border-bottom:3px solid var(--orange)}
+.tmain .val a:hover{color:var(--orange)}
+.tmain .val.mail{font-family:var(--body);text-transform:none;font-weight:700;font-size:1.05rem;word-break:break-all}
+.tmain .note{font-size:.85rem;color:var(--muted);margin-top:6px}
+.tmain .wide{grid-column:1/-1}
+.tmap{border-left:3px dashed rgba(243,233,214,.35);padding:24px;display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.tmap svg{width:100%;height:auto;display:block}
+.tmap .btn{justify-content:center;font-size:1rem}
+@media (max-width:860px){
+  .ticket{grid-template-columns:1fr}
+  .ticket::before,.ticket::after{display:none}
+  .tmap{border-left:0;border-top:3px dashed rgba(243,233,214,.35)}
+  .tmain{grid-template-columns:1fr}
+}
+
+/* ---------- footer ---------- */
+footer{--ripc:var(--black);background:var(--black);padding:60px 0 40px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+footer .brand span{color:var(--cream)}
+footer p{margin:0}
+footer a{color:var(--cream)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* reveals + hero intro (CSS so they finish even if JS stalls) */
+.rvon .rv{opacity:0;translate:0 28px;transition:opacity .6s ease,translate .6s cubic-bezier(.2,.8,.2,1)}
+.rvon .rv.in{opacity:1;translate:0 0}
+@keyframes wordIn{from{opacity:0;transform:translateY(55%) rotate(-4deg)}to{opacity:1;transform:none}}
+@keyframes posterIn{from{opacity:0;translate:0 40px;rotate:7deg}to{opacity:1;translate:0 0;rotate:0deg}}
+@keyframes stampIn{from{transform:rotate(-70deg) scale(0)}to{transform:rotate(-12deg) scale(1)}}
+.hero h1 .w{animation:wordIn .7s cubic-bezier(.3,1.5,.5,1) both}
+.hero h1 .w:nth-child(2){animation-delay:.1s}.hero h1 .w:nth-child(3){animation-delay:.22s}
+.poster{animation:posterIn .9s cubic-bezier(.2,.8,.2,1) .2s both}
+.stamp{animation:stampIn .5s cubic-bezier(.3,1.6,.5,1) .8s both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rvon .rv{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="The Sound Factory, home">
+      <img src="img/logo-icon.png" alt="" width="46" height="46">
+      <span>The Sound Factory<small>Athlone</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#play">Play</a>
+      <a href="#lineup">In stock</a>
+      <a href="#inside">Inside</a>
+      <a href="#visit">Visit</a>
+      <a class="call" href="tel:+353906478983">090 647 8983</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero grain" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <div class="presents kicker">Upper Irishtown · Athlone · Co. Westmeath</div>
+      <h1 id="hero-title"><span class="w">Turn</span> <span class="w">it</span> <span class="w up">up.</span></h1>
+      <p class="lede"><strong>The Sound Factory</strong> is Athlone's music shop, in the centre of town and serving musicians for <strong>over 30 years</strong>. Guitars, drums, keys, trad instruments, amps and PA, for first-timers and for bands that gig every weekend.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#play">Play a guitar right here ↓</a>
+        <a class="btn" href="#visit">Find the shop</a>
+      </div>
+    </div>
+    <div class="poster" aria-hidden="false">
+      <span class="tape t1"></span><span class="tape t2"></span>
+      <div class="ph">
+        <img src="img/shopfront.jpg" alt="The Sound Factory shopfront in Athlone: black fascia with the shop name, guitars and ukuleles in the window" width="640" height="408">
+      </div>
+      <div class="pbill">
+        <b>Live in Athlone</b>
+        <div class="date">Mon–Sat<br>10am–5.30pm</div>
+        <span>Admission free · Try before you buy</span>
+      </div>
+      <div class="stamp" aria-label="Rated 4.9 out of 5 on Google"><b>4.9</b><span>on Google</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="ticker" aria-label="Quick facts">
+      <span><b>30+ years</b> serving musicians</span>
+      <span>We <b>match internet prices</b></span>
+      <span><b>Lessons</b> &amp; <b>hire</b></span>
+      <span>Installs for <b>pubs, churches &amp; venues</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="play rip" id="play" aria-labelledby="play-title">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">Soundcheck</div>
+        <h2 id="play-title">Have a go.</h2>
+        <p>Tap any string to hear it. Pick a chord and hit <strong>Strum</strong>, or drag your finger across the strings. Then turn the gain up and see what happens.</p>
+      </div>
+      <span class="hand">Sound on! Every first chord starts somewhere.</span>
+    </div>
+
+    <div class="amp" id="amp">
+      <div class="panel">
+        <div class="chords" role="group" aria-label="Chord shapes">
+          <button type="button" data-chord="G" aria-pressed="false">G</button>
+          <button type="button" data-chord="C" aria-pressed="false">C</button>
+          <button type="button" data-chord="D" aria-pressed="false">D</button>
+          <button type="button" data-chord="Em" aria-pressed="true">Em</button>
+          <button type="button" data-chord="Am" aria-pressed="false">Am</button>
+          <button type="button" data-chord="E" aria-pressed="false">E</button>
+          <button type="button" class="free" data-chord="" aria-pressed="false">Free play</button>
+        </div>
+        <div class="strum">
+          <button type="button" id="strumDown">Strum ↓</button>
+          <button type="button" class="up" id="strumUp">Strum ↑</button>
+        </div>
+        <div class="knob">
+          <label for="gain">Gain</label>
+          <input type="range" id="gain" min="0" max="11" step="0.5" value="5" aria-describedby="gainhint">
+          <output id="gainOut" for="gain">5</output>
+        </div>
+      </div>
+      <div class="neck">
+        <div class="board" id="board" role="group" aria-label="Guitar neck, open strings to fifth fret. Each button plays one note."></div>
+      </div>
+      <div class="fretnums" aria-hidden="true"><span>open</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+      <noscript><p>This little guitar needs JavaScript. The real ones in the shop don't.</p></noscript>
+      <div class="readout" aria-live="polite">
+        <div class="now" id="now">Em <em>· 0 2 2 0 0 0</em></div>
+        <small id="gainhint">Clean up to 5, crunch after that, and yes, it goes to 11. On an iPhone, flip the silent switch off.</small>
+      </div>
+    </div>
+
+    <div class="after">
+      <p>Now come in and try the real thing.</p>
+      <a class="btn" href="#visit">Find us in Irishtown →</a>
+    </div>
+  </div>
+</section>
+
+<section class="lineup rip" id="lineup" aria-labelledby="lineup-title">
+  <div class="wrap">
+    <div class="bill">
+      <span class="tape t1"></span><span class="tape t2"></span>
+      <div class="kicker">The Sound Factory presents · in stock now</div>
+      <h2 id="lineup-title">Acoustic &amp; electric guitars</h2>
+      <p class="l2">Bass <span class="sep">✶</span> Amps <span class="sep">✶</span> Effects</p>
+      <p class="l3">Drums <span class="sep">/</span> Keyboards <span class="sep">/</span> Digital pianos</p>
+      <p class="l4">Banjos · Mandolins · Violins · Accordions · Ukuleles</p>
+      <p class="l3">PA systems, from quiz nights to wedding band rigs</p>
+      <hr>
+      <div class="kicker" style="margin-bottom:16px">With special guests</div>
+      <div class="guests">
+        <div class="guest">
+          <span class="kicker">Learn</span>
+          <h3>Music lessons</h3>
+          <p>Starting out or getting back into it? Ask in the shop about lessons.</p>
+        </div>
+        <div class="guest">
+          <span class="kicker">Borrow</span>
+          <h3>Instrument &amp; PA hire</h3>
+          <p>Need a rig for one night? Instruments and PA equipment are available to hire.</p>
+        </div>
+        <div class="guest">
+          <span class="kicker">Install</span>
+          <h3>Sound for venues</h3>
+          <p>Full installation for venues of every size, from small pubs and churches to big live rooms.</p>
+        </div>
+      </div>
+      <p class="small">Also on the counter: strings · cables · straps · stands · cases · bags · tuners · valves · picks · small percussion</p>
+    </div>
+
+    <div class="pricematch">
+      <div class="stub">Admit one</div>
+      <div class="txt">
+        <h3>Seen it cheaper online?</h3>
+        <p>The Sound Factory matches internet prices. The difference is you can pick it up, plug it in and play it before you buy, with friendly advice from people who know the gear.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="inside rip" id="inside" aria-labelledby="inside-title">
+  <div class="wrap">
+    <div class="sechead">
+      <h2 id="inside-title">Inside the <em>Factory</em></h2>
+      <p>Walls of guitars, a kit in the middle of the floor and amps you're allowed to turn on. This is the shop, as it is.</p>
+    </div>
+    <div class="wall">
+      <figure class="snap s1"><span class="tape"></span>
+        <img src="img/guitar-wall.jpg" alt="A long wall of acoustic, electric and bass guitars hanging in rows inside The Sound Factory" width="640" height="427" loading="lazy">
+        <figcaption>The guitar wall</figcaption>
+      </figure>
+      <figure class="snap s2"><span class="tape"></span>
+        <img src="img/trying-amps.jpg" alt="A customer crouched by a Marshall amp, trying out a guitar in the shop" width="640" height="427" loading="lazy">
+        <figcaption>Try before you buy. Seriously.</figcaption>
+      </figure>
+      <figure class="snap s3 duo"><span class="tape"></span>
+        <img src="img/guitarist-mono.jpg" alt="Black-and-white photo of a guitarist playing an electric guitar beside amplifiers" width="640" height="452" loading="lazy">
+        <figcaption>Plug in, play loud</figcaption>
+      </figure>
+      <figure class="snap s4"><span class="tape"></span>
+        <img src="img/benny-drums.jpg" alt="Benny behind a drum kit in the middle of the shop floor, surrounded by guitars" width="640" height="427" loading="lazy">
+        <figcaption>Benny, behind the kit</figcaption>
+      </figure>
+      <figure class="snap s5"><span class="tape"></span>
+        <img src="img/ukulele-wall.jpg" alt="Ukuleles and small acoustic guitars hanging on a white slatwall with price tags" width="320" height="480" loading="lazy">
+        <figcaption>Ukes in a row</figcaption>
+      </figure>
+      <figure class="snap s6"><span class="tape"></span>
+        <img src="img/back-room.jpg" alt="The back room of the shop with digital pianos, keyboards and acoustic guitars" width="640" height="427" loading="lazy">
+        <figcaption>The back room: keys &amp; acoustics</figcaption>
+      </figure>
+      <figure class="snap s7"><span class="tape"></span>
+        <img src="img/speaker-wall.jpg" alt="A sunburst acoustic guitar in front of a stack of PA speakers" width="640" height="427" loading="lazy">
+        <figcaption>PA, stacked high</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="benny rip" aria-labelledby="benny-title">
+  <div class="wrap">
+    <div class="pic">
+      <img src="img/benny-shopfloor.jpg" alt="Benny Dermody standing on the shop floor holding a guitar, guitars on every wall around him" width="640" height="427" loading="lazy">
+      <span class="scrawl">Ask for Benny</span>
+    </div>
+    <div>
+      <div class="kicker" style="color:var(--orange-d)">Benny Dermody</div>
+      <h2 id="benny-title">The man behind <em>the counter.</em></h2>
+      <p>Benny Dermody runs the only dedicated music shop in Athlone. Bring in the question you've been googling for a week, the pedal that's humming, or the kid who wants a first guitar for Christmas. You'll get a straight answer and a chat.</p>
+      <ul class="press">
+        <li><q>The Sound Factory is that place and Benny delivers on all fronts!</q>
+          <cite>Ken Browne, <a href="https://www.kenbrowne.ie/blog/athlone-live" rel="noopener">Athlone Live</a></cite></li>
+        <li><q>A reliable and friendly lifeline right in the middle of town.</q>
+          <cite><a href="https://www.musicmaker.ie/the-best-music-shops-in-ireland-part-two" rel="noopener">Music Maker</a>, The Best Music Shops in Ireland</cite></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="word rip" aria-labelledby="word-title">
+  <div class="wrap">
+    <div class="sechead">
+      <h2 id="word-title">Word <em>of mouth</em></h2>
+      <p>Left by customers on the shop's own testimonials page.</p>
+    </div>
+    <div class="strips">
+      <figure class="strip">
+        <blockquote>Have to say, the staff in the sound factory are brilliant and always take care of their customers very professionally. Deffo recommend this business for all your music needs.</blockquote>
+        <figcaption>Michael Woods<span>Customer testimonial</span></figcaption>
+      </figure>
+      <figure class="strip">
+        <blockquote>I bought an ltd f10 from here and its brilliant thanks alot!!! I’ll be back again</blockquote>
+        <figcaption>John Stapleton<span>Customer testimonial</span></figcaption>
+      </figure>
+    </div>
+    <div class="rating">
+      <div class="big">4.9</div>
+      <div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>Average Google rating from well over a hundred reviews.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit rip" id="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div class="kicker">Doors open</div>
+    <h2 id="visit-title">Come in.<br>Plug in.</h2>
+    <div class="ticket">
+      <div class="tmain">
+        <div class="wide">
+          <span class="kicker">Venue</span>
+          <div class="val">The Sound Factory<br>Upper Irishtown, Athlone<br>Co. Westmeath</div>
+        </div>
+        <div>
+          <span class="kicker">Doors</span>
+          <div class="val">Mon–Sat<br>10am–5.30pm</div>
+          
+        </div>
+        <div>
+          <span class="kicker">Call</span>
+          <div class="val"><a href="tel:+353906478983">090 647 8983</a></div>
+          <div class="note">Ask about stock, lessons or hire</div>
+        </div>
+        <div class="wide">
+          <span class="kicker">Email</span>
+          <div class="val mail"><a href="mailto:bennydermody@gmail.com">bennydermody@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="tmap">
+        <svg viewBox="0 0 300 220" role="img" aria-labelledby="maptitle">
+          <title id="maptitle">Sketch map: The Sound Factory in Upper Irishtown, in the centre of Athlone beside the River Shannon</title>
+          <defs>
+            <pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#F3E9D6" opacity=".18"/></pattern>
+          </defs>
+          <rect width="300" height="220" fill="url(#ht)"/>
+          <path d="M70 -5 C 95 40, 60 80, 88 120 S 120 190, 96 230" fill="none" stroke="#F68121" stroke-width="22" stroke-linecap="round" opacity=".9"/>
+          <text x="40" y="200" fill="#F68121" font-family="Anton, sans-serif" font-size="13" letter-spacing="2" transform="rotate(-72 40 200)">RIVER SHANNON</text>
+          <path d="M100 118 L 290 96" stroke="#F3E9D6" stroke-width="3" opacity=".45"/>
+          <path d="M150 20 L 210 210" stroke="#F3E9D6" stroke-width="3" opacity=".3"/>
+          <text x="150" y="150" fill="#F3E9D6" font-family="Archivo, sans-serif" font-weight="800" font-size="11" letter-spacing="2" opacity=".7">ATHLONE</text><text x="150" y="164" fill="#F3E9D6" font-family="Archivo, sans-serif" font-weight="800" font-size="11" letter-spacing="2" opacity=".7">TOWN CENTRE</text>
+          <g transform="translate(205 92)">
+            <circle cy="-20" r="16" fill="#F68121" opacity=".25"><animate attributeName="r" values="12;22;12" dur="2.4s" repeatCount="indefinite"/></circle>
+            <path d="M0 6 C -10 -6, -12 -14, -12 -18 A 12 12 0 1 1 12 -18 C 12 -14, 10 -6, 0 6 Z" transform="translate(0 -6)" fill="#F68121" stroke="#0e0d0c" stroke-width="2"/>
+            <circle cy="-24" r="4.5" fill="#0e0d0c"/>
+          </g>
+          <text x="166" y="58" fill="#F3E9D6" font-family="Anton, sans-serif" font-size="15" letter-spacing="1">UPPER IRISHTOWN</text>
+        </svg>
+        <a class="btn solid" href="https://www.google.com/maps/dir/?api=1&amp;destination=The+Sound+Factory+Upper+Irishtown+Athlone" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rip">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo-icon.png" alt="" width="46" height="46" loading="lazy"><span>The Sound Factory<small>Athlone</small></span></a>
+    <p>Upper Irishtown, Athlone, Co. Westmeath · <a href="tel:+353906478983">090 647 8983</a> · Mon–Sat 10am–5.30pm</p>
+    <p>Redesign preview · photos from The Sound Factory</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  /* ================= GUITAR ================= */
+  var board=document.getElementById('board');
+  if(!board) return;
+  var NAMES=['E','A','D','G','B','e'];          // low -> high
+  var MIDI=[40,45,50,55,59,64];
+  var THICK=[4.2,3.6,3,2.4,1.7,1.3];
+  var NOTE=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+  var CHORDS={G:[3,2,0,0,0,3],C:[-1,3,2,0,1,0],D:[-1,-1,0,2,3,2],Em:[0,2,2,0,0,0],Am:[-1,0,2,2,1,0],E:[0,2,2,1,0,0]};
+  var FINGERS={G:[2,1,0,0,0,3],C:[0,3,2,0,1,0],D:[0,0,0,1,3,2],Em:[0,2,3,0,0,0],Am:[0,0,2,3,1,0],E:[0,2,3,1,0,0]};
+  var FRETS=6, chord='Em';
+  var cells=[]; // [s][f]
+  var mq=window.matchMedia('(max-width:760px)');
+
+  for(var s=0;s<6;s++){
+    cells[s]=[];
+    for(var f=0;f<FRETS;f++){
+      var b=document.createElement('button');
+      b.type='button';
+      b.className='cell f'+f+(s<3?' wound':'');
+      b.dataset.s=s; b.dataset.f=f;
+      var m=MIDI[s]+f;
+      b.setAttribute('aria-label',(s===5?'High e':NAMES[s])+' string, '+(f===0?'open':'fret '+f)+', note '+NOTE[m%12]);
+      b.innerHTML='<span class="str" style="--t:'+THICK[s]+'px"></span><span class="dot"></span>'+(f===0?'<span class="slab">'+NAMES[s]+'</span>':'');
+      board.appendChild(b);
+      cells[s][f]=b;
+    }
+  }
+  var inlays=[];
+  [3,5].forEach(function(f){var d=document.createElement('span');d.className='inlay';d.dataset.f=f;board.appendChild(d);inlays.push(d);});
+
+  function layout(){
+    var v=mq.matches;
+    for(var s=0;s<6;s++)for(var f=0;f<FRETS;f++){
+      var c=cells[s][f];
+      if(v){c.style.gridColumn=(s+1);c.style.gridRow=(f+1);}
+      else{c.style.gridColumn=(f+1);c.style.gridRow=(6-s);}
+    }
+    inlays.forEach(function(d){
+      var f=+d.dataset.f, r=cells[2][f], r2=cells[3][f];
+      // place between strings D and G (centre of neck)
+      var br=board.getBoundingClientRect(), a=r.getBoundingClientRect(), z=r2.getBoundingClientRect();
+      d.style.left=((a.left+z.right)/2-br.left)+'px';
+      d.style.top=((a.top+z.bottom)/2-br.top)+'px';
+    });
+  }
+  layout();
+  (mq.addEventListener?mq.addEventListener('change',layout):mq.addListener(layout));
+  window.addEventListener('resize',layout);
+  window.addEventListener('load',layout);
+
+  function showChord(name){
+    chord=name;
+    for(var s=0;s<6;s++)for(var f=0;f<FRETS;f++){cells[s][f].classList.remove('on','open','mute');cells[s][f].querySelector('.dot').textContent='';}
+    var now=document.getElementById('now');
+    if(!name){now.innerHTML='Free play <em>· tap any fret</em>';return;}
+    var sh=CHORDS[name], fi=FINGERS[name];
+    for(s=0;s<6;s++){
+      var fr=sh[s], d;
+      if(fr<0){cells[s][0].classList.add('mute');cells[s][0].querySelector('.dot').textContent='×';}
+      else if(fr===0){cells[s][0].classList.add('on','open');}
+      else{cells[s][fr].classList.add('on');cells[s][fr].querySelector('.dot').textContent=fi[s]||'';}
+    }
+    now.innerHTML=name+' <em>· '+sh.map(function(x){return x<0?'x':x;}).join(' ')+'</em>';
+  }
+  showChord('Em');
+
+  /* ---- audio ---- */
+  var ctx=null,input,dry,wet,shaper,tone,comp,master,cache={},voices=[];
+  var gainEl=document.getElementById('gain'),gainOut=document.getElementById('gainOut');
+  function curve(k){var n=2048,c=new Float32Array(n);for(var i=0;i<n;i++){var x=i*2/n-1;c[i]=(1+k)*x/(1+k*Math.abs(x));}return c;}
+  function initAudio(){
+    if(ctx){if(ctx.state==='suspended')ctx.resume();return;}
+    var AC=window.AudioContext||window.webkitAudioContext; if(!AC) return;
+    ctx=new AC();
+    input=ctx.createGain(); dry=ctx.createGain(); wet=ctx.createGain();
+    shaper=ctx.createWaveShaper(); shaper.oversample='4x';
+    tone=ctx.createBiquadFilter(); tone.type='lowpass'; tone.frequency.value=3600; tone.Q.value=.7;
+    var pre=ctx.createBiquadFilter(); pre.type='highpass'; pre.frequency.value=90;
+    comp=ctx.createDynamicsCompressor(); comp.threshold.value=-14; comp.ratio.value=4;
+    master=ctx.createGain(); master.gain.value=.9;
+    input.connect(dry); dry.connect(comp);
+    input.connect(pre); pre.connect(shaper); shaper.connect(tone); tone.connect(wet); wet.connect(comp);
+    comp.connect(master); master.connect(ctx.destination);
+    // silent unlock (iOS)
+    var sb=ctx.createBuffer(1,1,22050),src=ctx.createBufferSource();src.buffer=sb;src.connect(ctx.destination);src.start(0);
+    setGain();
+    if(ctx.state==='suspended')ctx.resume();
+  }
+  function setGain(){
+    var v=+gainEl.value; gainOut.textContent=v%1?v.toFixed(1):v;
+    gainEl.style.setProperty('--p',(v/11*100)+'%');
+    if(!ctx) return;
+    var drive=Math.max(0,(v-5)/6);                 // 0..1 above 5
+    var lvl=.25+Math.min(v,5)*.09;                 // clean volume
+    var t=ctx.currentTime;
+    dry.gain.setTargetAtTime(lvl*(1-drive*.92),t,.03);
+    wet.gain.setTargetAtTime(drive*.42,t,.03);
+    shaper.curve=curve(8+drive*90);
+    tone.frequency.setTargetAtTime(4200-drive*1500,t,.05);
+  }
+  gainEl.addEventListener('input',setGain);
+
+  function freq(m){return 440*Math.pow(2,(m-69)/12);}
+  function ks(m){
+    if(cache[m]) return cache[m];
+    var sr=ctx.sampleRate,hz=freq(m),len=Math.floor(sr*2.4),N=Math.max(2,Math.round(sr/hz));
+    var buf=ctx.createBuffer(1,len,sr),d=buf.getChannelData(0),ring=new Float32Array(N),i,prev=0;
+    for(i=0;i<N;i++){var r=Math.random()*2-1;ring[i]=(r+prev)*.5;prev=r;}
+    var decay=.9955+Math.min(.0038,(hz-80)/260*.003),idx=0;
+    for(i=0;i<len;i++){var nx=(idx+1)%N,v=ring[idx];d[i]=v;ring[idx]=decay*.5*(v+ring[nx]);idx=nx;}
+    // short fade out
+    for(i=len-2000;i<len;i++)d[i]*=(len-i)/2000;
+    return cache[m]=buf;
+  }
+  function pluck(s,f,when,vel){
+    if(!ctx) return;
+    when=when||ctx.currentTime; vel=vel||.8;
+    var old=voices[s]; if(old){try{old.g.gain.setTargetAtTime(0,when,.015);old.src.stop(when+.1);}catch(e){}}
+    var src=ctx.createBufferSource(),g=ctx.createGain();
+    src.buffer=ks(MIDI[s]+f); g.gain.value=vel;
+    src.connect(g); g.connect(input); src.start(when);
+    voices[s]={src:src,g:g};
+    var delay=Math.max(0,(when-ctx.currentTime)*1000);
+    setTimeout(function(){visual(s,f);},delay);
+  }
+  function visual(s,f){
+    for(var k=0;k<FRETS;k++){var c=cells[s][k];c.classList.remove('ring');void c.offsetWidth;c.classList.add('ring');}
+    var cell=cells[s][f];cell.classList.remove('flash');void cell.offsetWidth;cell.classList.add('flash');
+  }
+  function noteText(s,f){var m=MIDI[s]+f;return NOTE[m%12]+(Math.floor(m/12)-1);}
+  function fretFor(s,cellF){ if(chord){var fr=CHORDS[chord][s];return fr;} return cellF; }
+
+  function strum(dir){
+    initAudio(); if(!ctx) return;
+    var sh=chord?CHORDS[chord]:[0,0,0,0,0,0], t=ctx.currentTime+.02, order=[0,1,2,3,4,5];
+    if(dir<0) order.reverse();
+    var n=0;
+    order.forEach(function(s){ if(sh[s]<0) return; pluck(s,sh[s],t+n*.032,dir<0?.6:.75); n++; });
+  }
+  document.getElementById('strumDown').addEventListener('click',function(){strum(1);});
+  document.getElementById('strumUp').addEventListener('click',function(){strum(-1);});
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chords button'),function(btn){
+    btn.addEventListener('click',function(){
+      Array.prototype.forEach.call(document.querySelectorAll('.chords button'),function(o){o.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      showChord(btn.dataset.chord);
+      initAudio(); if(ctx && btn.dataset.chord) strum(1);
+    });
+  });
+
+  // tap / drag on the neck
+  var down=false,lastKey='';
+  function playCell(el,fromDrag){
+    var s=+el.dataset.s,f=+el.dataset.f;
+    var fr=fromDrag?fretFor(s,f):f;
+    if(fromDrag && fr<0) return;
+    // tapping a fret in chord mode plays that fret (lets people explore); dragging uses the chord shape
+    pluck(s,fr,0,.85);
+    if(!chord || !fromDrag){
+      var now=document.getElementById('now');
+      if(!chord) now.innerHTML=noteText(s,fr)+' <em>· '+(s===5?'high e':NAMES[s])+' string, '+(fr===0?'open':'fret '+fr)+'</em>';
+    }
+  }
+  board.addEventListener('pointerdown',function(e){
+    var el=e.target.closest('.cell'); if(!el) return;
+    initAudio(); if(!ctx) return;
+    e.preventDefault();
+    down=true; lastKey=el.dataset.s;
+    playCell(el,false);
+  });
+  board.addEventListener('pointermove',function(e){
+    if(!down) return;
+    var el=document.elementFromPoint(e.clientX,e.clientY); el=el&&el.closest?el.closest('.cell'):null;
+    if(!el||el.dataset.s===lastKey) return;
+    lastKey=el.dataset.s; playCell(el,true);
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(function(t){board.addEventListener(t,function(){down=false;lastKey='';});});
+  board.addEventListener('click',function(e){ // keyboard activation
+    if(e.detail!==0) return; var el=e.target.closest('.cell'); if(!el) return; initAudio(); playCell(el,false);
+  });
+  ['touchend','click'].forEach(function(t){document.addEventListener(t,function(){if(ctx&&ctx.state==='suspended')ctx.resume();},{passive:true});});
+
+  /* ================= REVEALS ================= */
+  var rv=document.querySelectorAll('.snap, .bill > p, .guest, .pricematch, .strip, .press li, .ticket');
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+    document.documentElement.classList.add('rvon');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -6% 0px'});
+    Array.prototype.forEach.call(rv,function(el){el.classList.add('rv');io.observe(el);});
+  }
+  /* ================= MOTION ================= */
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!window.gsap) return;
+  if(window.Lenis){
+    var lenis=new Lenis({lerp:.12});
+    function raf(t){lenis.raf(t);requestAnimationFrame(raf);} requestAnimationFrame(raf);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length<2)return;var tg=document.querySelector(id);if(tg){e.preventDefault();lenis.scrollTo(tg,{offset:-10});}});});
+    if(window.ScrollTrigger) lenis.on('scroll',ScrollTrigger.update);
+  }
+  if(!window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.to('.poster .ph img',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+})();
+</script>
+</body>
+</html>
